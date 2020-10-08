@@ -1,7 +1,6 @@
 Welcome to the JarmesQuake wiki!
-Welcome to the FishStory wiki! Please check out our:
+Please check out our:
 
-    Project manifesto
-    Process journal
-    2D top-down map
-
+*[Project manifesto](https://github.com/caseyjarmes/JarmesQuake/wiki/Project-manifesto)
+*[Process journal](https://github.com/caseyjarmes/JarmesQuake/wiki/Process-journal)
+*[Level map](https://github.com/caseyjarmes/JarmesQuake/wiki/Level-map)
