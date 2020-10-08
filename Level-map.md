@@ -1,0 +1,7 @@
+![2D Map](https://i.imgur.com/rez3u24.png)
+The quake level Jailhouse Rock is centered around a three-story cellblock. The walls of these rooms are covered in cells that players can dip in and out as they fight. Staircases lead between different floors, and to the roof. A square pit in the center of the second and third floors can be used to jump between floors and shoot opponents on different floors. A cell on the second floor has a hole in it, leading to the cafeteria roof, and a cell on the third floor has a rope ladder leading down to the side path. From the roof, players can either snipe opponents or jump down to other parts of the map.
+
+On the north side of the cellblock is a cafeteria containing tables players can shoot at eachother from. The tent shaped roof of this cafeteria can be fought on as well. To the south of the cellblock is the prison yard, a mostly open area containing a pond and a large rock that can be used for cover. In the southeast corner of the prison yard is a watchtower with a ladder inside that can be climbed and used as a sniper's perch. Connecting the cafeteria and prison yard is a side path surrounded by fences.
+
+![Flow chart](https://i.imgur.com/bbEGvYD.png)
+A flow diagram of the map. Black arrows represent doorways, blue represent ladders, yellow represent staircases, and red represents jumping.
