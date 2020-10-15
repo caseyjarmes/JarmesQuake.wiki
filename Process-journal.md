@@ -22,6 +22,8 @@
 * 2020-10-08 23:00
 >Learned that ladders don't exist in Quake, made revisions to the map. The watchtower will be replaced by a basketball court and the rope ladders will now be one way jumps.
 
-
 * 2020-10-09 15:00
 >Expanded greybox to feature cafeteria, yard.
+
+* 2020-10-14 20:30
+>Completed greybox, adding deathmatch spawns, clip walls, pool
