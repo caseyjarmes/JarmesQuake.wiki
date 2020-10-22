@@ -28,5 +28,8 @@
 * 2020-10-14 20:30
 >Completed greybox, adding deathmatch spawns, clip walls, pool
 
+* Greybox Tour
+![](https://www.youtube.com/watch?v=C1SGZjWeAfE)
+
 * 2020-10-14 21:25
 >Completed alpha version of level. This version features lighting and weapon spawns. I also adjusted some troublseome level geometry (rearranged tables so players don't get stuck on them, made a ramp out of the pool, added stairs back into Cellblock 3 from Caf Roof).
