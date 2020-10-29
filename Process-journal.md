@@ -38,8 +38,23 @@
 
 * 2020-10-22 14:30
 >Playtested the map with three other students, recorded their responses.
-![Playtest data 1](https://i.imgur.com/VFGZWxu.png)
-![Playtest data 2](https://i.imgur.com/Inu2nlH.png)
+>![Playtest data 1](https://i.imgur.com/VFGZWxu.png)
+>![Playtest data 2](https://i.imgur.com/Inu2nlH.png)
 >Overall, do you have any suggestions to improve the map?
 >"Really good overall! Tons of secrets, was still finding new stuff when the match was almost done. The only major change I'd make is the small fenced i"
 >"maybe have some healing item to survive after the battle? I guess"
+
+* 2020-10-26 13:30
+>Began texturing the map. I decided to use a grey brick texture for the cellblock walls and a drawbridge texture for the fence. Quake doesn't actually have any grass textures, so I used a mayan jungle texture for the yard grass.
+
+* 2020-10-27 15:30
+>I completed the texturing. Redwood for the cafeteria roof, other shades of wood for the tables, metal with holes for the cells, tiled floor for the ground, and a different shade of bricks for the cellblock ledges. I also put a demonic pentagram in the center of the basketball hoop.
+
+* 2020-10-28 00:15
+>Inspired by John Romero's 8 rules, I slightly adjusted the floors to be less uniform.
+
+* 2020-10-28 18:30
+>I replaced the ramps with black steps and added a skybox around the map. After playtesting and ironing out some kinks, I decided the map was ready for submission.
+
+*Walkthrough:
+>
