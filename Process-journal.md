@@ -35,3 +35,11 @@
 >Completed alpha version of level. This version features lighting and weapon spawns. I also adjusted some troublseome level geometry (rearranged tables so players don't get stuck on them, made a ramp out of the pool, added stairs back into Cellblock 3 from Caf Roof).
 >![Alpha Caf](https://i.imgur.com/hTz44NN.png)
 >![Alpha Yard](https://i.imgur.com/JVu1MRN.png)
+
+* 2020-10-22 14:30
+>Playtested the map with three other students, recorded their responses.
+![Playtest data 1](https://i.imgur.com/VFGZWxu.png)
+![Playtest data 2](https://i.imgur.com/Inu2nlH.png)
+>Overall, do you have any suggestions to improve the map?
+>"Really good overall! Tons of secrets, was still finding new stuff when the match was almost done. The only major change I'd make is the small fenced i"
+>"maybe have some healing item to survive after the battle? I guess"
