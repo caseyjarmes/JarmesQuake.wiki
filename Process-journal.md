@@ -41,8 +41,8 @@
 >![Playtest data 1](https://i.imgur.com/VFGZWxu.png)
 >![Playtest data 2](https://i.imgur.com/Inu2nlH.png)
 >Overall, do you have any suggestions to improve the map?
->"Really good overall! Tons of secrets, was still finding new stuff when the match was almost done. The only major change I'd make is the small fenced i"
->"maybe have some healing item to survive after the battle? I guess"
+ >"Really good overall! Tons of secrets, was still finding new stuff when the match was almost done. The only major change I'd make is the small fenced i"
+ >"maybe have some healing item to survive after the battle? I guess"
 
 * 2020-10-26 13:30
 >Began texturing the map. I decided to use a grey brick texture for the cellblock walls and a drawbridge texture for the fence. Quake doesn't actually have any grass textures, so I used a mayan jungle texture for the yard grass.
@@ -57,4 +57,4 @@
 >I replaced the ramps with black steps and added a skybox around the map. After playtesting and ironing out some kinks, I decided the map was ready for submission.
 
 *Walkthrough:
->
+>[![Alt text](https://img.youtube.com/vi/https://www.youtube.com/watch?v=UUzrFCDSqTw&feature=youtu.be/0.jpg)](https://www.youtube.com/watch?v=VID)
