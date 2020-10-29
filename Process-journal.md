@@ -57,4 +57,4 @@
 >I replaced the ramps with black steps and added a skybox around the map. After playtesting and ironing out some kinks, I decided the map was ready for submission.
 
 *Walkthrough:
-![Video](https://www.youtube.com/watch?v=UUzrFCDSqTw&feature=youtu.be)
+>[Video](https://www.youtube.com/watch?v=UUzrFCDSqTw&feature=youtu.be)
